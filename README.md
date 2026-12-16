@@ -1,16 +1,40 @@
-## Hi there 👋
+# Outsouroll — Yacht Sales & Marine Lifestyle
 
-<!--
-**outsouroll/outsouroll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Outsouroll is a yacht sales and marine lifestyle brand focused on luxury vessels, contemporary design, comfort, and recreational boating.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to connect customers with extraordinary possibilities on the water through a refined and accessible digital experience.
+
+## Yacht Categories
+
+- Luxury Motor Yachts
+- Sailing Yachts
+- Sport Yachts
+- Catamarans
+- Recreational Boats
+- Superyachts
+
+## Our Mission
+
+To present yacht and boating options that reflect elegance, functionality, and individual lifestyle preferences.
+
+## Our Values
+
+- Professionalism
+- Quality and attention to detail
+- Transparency
+- Customer satisfaction
+- Innovation and elegance
+
+## Website
+
+https://outsouroll.github.io
+
+## About This Repository
+
+This repository contains the website project for Outsouroll, developed to showcase its brand identity and yacht collection.
+
+---
+
+© 2026 Outsouroll. All rights reserved.

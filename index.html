@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#25292d">
+<meta name="description" content="Outsouroll brings together luxury yacht and marine lifestyle concepts, from motor and sailing yachts to sport boats, catamarans and superyachts.">
+<title>Outsouroll — Yacht Sales & Marine Lifestyle</title>
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<div class="wrap header-inner">
+<a class="brand" href="./" aria-label="Outsouroll home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>OUTSOUROLL<small>YACHTS &amp; MARINE LIFESTYLE</small></span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#collection">Yacht collection</a><a href="#guide">Yacht guide</a><a href="#about">About</a></nav>
+<button type="button" id="menu" class="menu" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">+</span></button>
+<a class="nav-cta" href="#collection">Discover yachts <span aria-hidden="true">↗</span></a>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">YACHT SALES &amp; MARINE LIFESTYLE</p>
+<h1>Beyond the<br><em>horizon.</em></h1>
+<p>Explore the world of yachting, with distinctive vessels, contemporary design and a passion for life on the water.</p>
+<a class="button light-button" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
+</div>
+<div class="hero-photo"><img src="assets/hero.webp" alt="A luxurious contemporary motor yacht cruising in open coastal waters" width="1680" height="1120" fetchpriority="high"></div>
+</div>
+</section>
+<section class="wrap collection" id="collection">
+<div class="section-head">
+<div><p class="eyebrow">FIND YOUR NEXT HORIZON</p><h2>The yacht collection.</h2></div>
+<p>Explore six vessel categories and compare their characteristic features to find inspiration for your time on the water.</p>
+</div>
+<div class="catalog-bar">
+<div class="filters" role="group" aria-label="Filter vessels">
+<button data-filter="all" class="filter active" type="button" aria-pressed="true">All yachts</button>
+<button data-filter="motor" class="filter" type="button" aria-pressed="false">Motor</button>
+<button data-filter="sailing" class="filter" type="button" aria-pressed="false">Sailing</button>
+<button data-filter="sport" class="filter" type="button" aria-pressed="false">Sport</button>
+<button data-filter="catamaran" class="filter" type="button" aria-pressed="false">Catamarans</button>
+<button data-filter="recreation" class="filter" type="button" aria-pressed="false">Day boats</button>
+<button data-filter="super" class="filter" type="button" aria-pressed="false">Superyachts</button>
+</div>
+<label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search yacht categories" placeholder="Search yachts"></label>
+</div>
+<div class="collection-tools"><p id="results" aria-live="polite">6 vessel categories</p><button type="button" id="compare-button" class="compare-button" disabled>Compare <span id="compare-count">0</span> of 3</button></div>
+<div class="catalog">
+<article class="vessel" data-key="motor" data-search="motor yacht engine luxury cruising monohull">
+<div class="photo"><img src="assets/motor.webp" alt="Modern motor yacht in a marina" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Luxury motor yachts</h3><span>Motor-powered</span></div><p>Refined living spaces and effortless cruising inspiration.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="motor"> Compare</label><button type="button" class="detail" data-detail="motor">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+<article class="vessel" data-key="sailing" data-search="sailing yacht sail wind monohull classic sailing">
+<div class="photo"><img src="assets/sailing.webp" alt="White sailing yacht with sails unfurled on open water" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Sailing yachts</h3><span>Wind-powered</span></div><p>For those drawn to the tradition and rhythm of sailing.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="sailing"> Compare</label><button type="button" class="detail" data-detail="sailing">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+<article class="vessel" data-key="sport" data-search="sport yacht performance speed motor engine sport cruiser">
+<div class="photo"><img src="assets/sport.webp" alt="Sleek sport yacht underway on coastal waters" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Sport yachts</h3><span>Performance-inspired</span></div><p>Dynamic lines and contemporary cruising layouts.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="sport"> Compare</label><button type="button" class="detail" data-detail="sport">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+<article class="vessel" data-key="catamaran" data-search="catamaran multihull twin hull sailing cruising open deck">
+<div class="photo"><img src="assets/catamaran.webp" alt="Modern cruising catamaran in clear coastal waters" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Catamarans</h3><span>Twin-hull design</span></div><p>Open living areas and a distinct approach to cruising.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="catamaran"> Compare</label><button type="button" class="detail" data-detail="catamaran">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+<article class="vessel" data-key="recreation" data-search="recreational day boat motor open deck coastal boating">
+<div class="photo"><img src="assets/recreation.webp" alt="Contemporary recreational boat with an open seating area" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Recreational boats</h3><span>Day boating</span></div><p>Versatile layouts for relaxing days and coastal exploration.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="recreation"> Compare</label><button type="button" class="detail" data-detail="recreation">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+<article class="vessel" data-key="super" data-search="superyacht large luxury yacht premium motor multi deck">
+<div class="photo"><img src="assets/super.webp" alt="Large multi-deck superyacht near a rocky coastline" width="960" height="640" loading="lazy"></div><div class="vessel-body"><div class="vessel-title"><h3>Superyachts</h3><span>Multi-deck living</span></div><p>Expansive interiors and a grand expression of nautical design.</p><div class="card-actions"><label><input type="checkbox" class="compare-check" value="super"> Compare</label><button type="button" class="detail" data-detail="super">Explore <span aria-hidden="true">↗</span></button></div></div>
+</article>
+</div>
+<div class="empty" id="empty" hidden><h3>No vessels match your search.</h3><p>Try a different search or explore all categories.</p><button class="button" type="button" id="reset">View all yachts</button></div>
+<p class="note">Vessel imagery is illustrative. This is a category showcase, not a confirmed inventory of yachts for sale. Specifications and purchase availability have not been established.</p>
+</section>
+<section class="guide" id="guide"><div class="wrap guide-inner"><div><p class="eyebrow">YACHT GUIDE</p><h2>Your voyage.<br><em>Your priorities.</em></h2><p>Before choosing a yacht, consider how you plan to use it and what kind of experience you want on the water.</p></div><div class="guide-list">
+<details open><summary>Define your cruising style</summary><p>Consider intended trips, preferred destinations, time aboard and the layout that best matches your lifestyle.</p></details>
+<details><summary>Review vessel features</summary><p>Explore cabin configuration, deck space, propulsion type and onboard amenities. Actual specifications vary by individual vessel.</p></details>
+<details><summary>Prepare for ownership</summary><p>Before a purchase, review confirmed vessel documents, maintenance history and independent professional inspections. Consider berthing, maintenance, operating expenses and training needs.</p></details>
+</div></div></section>
+<section id="about" class="wrap about"><p class="eyebrow">ABOUT OUTSOUROLL</p><h2>A refined perspective<br>on <em>life at sea.</em></h2><p>Outsouroll is a developing yacht sales and marine lifestyle brand concept, focused on bringing together luxury vessels, contemporary design and recreational boating ideas in one digital destination.</p><a href="#collection" class="text-link">Explore yacht categories <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer><div class="wrap footer-top"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>OUTSOUROLL<small>YACHTS &amp; MARINE LIFESTYLE</small></span></a><nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#guide">Yacht guide</a><a href="#about">About</a></nav></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Outsouroll.</span><span>Concept showcase · No online sales or confirmed inventory.</span></div></footer>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><button class="close" type="button" aria-label="Close vessel details">×</button><img id="detail-image" src="assets/motor.webp" alt="" width="960" height="640"><div class="dialog-content"><h2 id="detail-title"></h2><p id="detail-description"></p><ul id="detail-list"></ul><p class="note">General category information. Individual vessel characteristics may differ.</p></div></dialog>
+<dialog id="compare-dialog" aria-labelledby="compare-title"><button class="close" type="button" aria-label="Close comparison">×</button><div class="dialog-content"><h2 id="compare-title">Compare yacht categories</h2><p>General characteristics, not individual vessel specifications.</p><div class="compare-table-wrap"><table id="compare-table"><caption class="sr-only">Selected vessel category comparison</caption><thead></thead><tbody></tbody></table></div></div></dialog>
+</body></html>
